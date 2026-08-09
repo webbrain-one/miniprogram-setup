@@ -1,3 +1,5 @@
+
+
 # 背景
 在小程序中实现「组合式 API」的库已经有不少，比如 [vue-mini](https://github.com/vue-mini/vue-mini) 和 [wx-setup](https://github.com/Maizify/wx-setup)，它们都是使用 Vue3 的[响应式库](https://github.com/vuejs/core/tree/main/packages/reactivity)实现的。但是，Vue3 的响应式 API 特别复杂，我数了一下，暴露出来的竟然有 50 多个 API，当然我不是说它不好用，只是要下很大的功夫才能用好。
 
@@ -7,7 +9,7 @@
 直接在项目目录下运行以下命令。
 
 ```
-npm install miniprogram-setup
+pnpm add miniprogram-setup
 ```
 然后在小程序开发者工具中点击「构建 npm」。
 
